@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="146" height="46" viewBox="0 0 146 46" role="img" aria-label="Email">
+  <title>Email</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#101620"/>
+      <stop offset="100%" stop-color="#090C12"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.75" y="0.75" width="144.5" height="44.5" rx="11" fill="url(#bg)" stroke="#9FB2CA" stroke-opacity="0.38" stroke-width="1.5"/>
+  <g transform="translate(17 12) scale(0.9)"><rect x="1.1" y="3.9" width="21.8" height="16.2" rx="2.6" fill="none" stroke="#9FB2CA" stroke-width="1.9"/><path d="M2.6 6.6 12 13.3l9.4-6.7" fill="none" stroke="#9FB2CA" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="53" y="28.6" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" letter-spacing="0.5" fill="#E2EBF5">Email</text>
+</svg>

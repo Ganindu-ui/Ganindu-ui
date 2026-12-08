@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Ganindu Pabasara — Software Engineering Intern and Computer Science Undergraduate">
+  <title>Ganindu Pabasara — Software Engineering Intern | Computer Science Undergraduate</title>
+  <defs>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B0E14"/>
+      <stop offset="52%" stop-color="#0A0C12"/>
+      <stop offset="100%" stop-color="#070A0F"/>
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowPurple" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowBlue" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="nameGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="58%" stop-color="#D8E6F5"/>
+      <stop offset="100%" stop-color="#8FD9EE"/>
+    </linearGradient>
+    <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="50%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="baseline" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0"/>
+      <stop offset="28%" stop-color="#22D3EE" stop-opacity="0.9"/>
+      <stop offset="62%" stop-color="#3B82F6" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="orbitStroke" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.15"/>
+    </linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.1" fill="#8FA6C4" fill-opacity="0.085"/>
+    </pattern>
+    <clipPath id="clip">
+      <rect x="0.5" y="0.5" width="1199" height="319" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="1199" height="319" rx="18" fill="url(#card)"/>
+
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="320" fill="url(#dots)"/>
+    <ellipse cx="120" cy="36" rx="360" ry="220" fill="url(#glowCyan)"/>
+    <ellipse cx="1010" cy="300" rx="400" ry="240" fill="url(#glowPurple)"/>
+    <ellipse cx="660" cy="-40" rx="380" ry="200" fill="url(#glowBlue)"/>
+
+    <!-- abstract orbit / system graphic -->
+    <g transform="translate(975 160)" opacity="0.95">
+      <circle r="104" fill="none" stroke="#1B2433" stroke-width="1"/>
+      <circle r="74" fill="none" stroke="#1B2433" stroke-width="1"/>
+      <circle r="44" fill="none" stroke="#1B2433" stroke-width="1"/>
+      <g stroke="url(#orbitStroke)" stroke-width="1.6" fill="none" stroke-linecap="round">
+        <path d="M -104 0 A 104 104 0 0 1 24 -101">
+          <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="26s" repeatCount="indefinite"/>
+        </path>
+        <path d="M 74 0 A 74 74 0 0 1 -30 67">
+          <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="18s" repeatCount="indefinite"/>
+        </path>
+      </g>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="26s" repeatCount="indefinite"/>
+        <circle cx="104" cy="0" r="5" fill="#22D3EE"/>
+      </g>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="140" to="500" dur="18s" repeatCount="indefinite"/>
+        <circle cx="74" cy="0" r="4" fill="#8B5CF6"/>
+      </g>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="300" to="-60" dur="12s" repeatCount="indefinite"/>
+        <circle cx="44" cy="0" r="3.2" fill="#3B82F6"/>
+      </g>
+      <circle r="13" fill="#0E1420" stroke="#22D3EE" stroke-width="1.4"/>
+      <circle r="4.6" fill="#22D3EE">
+        <animate attributeName="r" values="4.6;6.4;4.6" dur="3.4s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="1;0.55;1" dur="3.4s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <!-- minimal geometry accents -->
+    <g opacity="0.5" stroke="#2A3850" fill="none" stroke-width="1.2">
+      <rect x="742" y="54" width="24" height="24" rx="5" transform="rotate(18 754 66)"/>
+      <path d="M 820 256 l 15 -26 l 15 26 z"/>
+      <circle cx="700" cy="232" r="7"/>
+    </g>
+
+    <!-- content -->
+    <g transform="translate(72 0)">
+      <g transform="translate(0 92)">
+        <rect x="0" y="-14" width="7" height="20" rx="3.5" fill="#22D3EE"/>
+        <text x="22" y="2" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" letter-spacing="4.1" fill="#4FD9F2">SOFTWARE ENGINEERING INTERN</text>
+      </g>
+
+      <text x="0" y="168" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="62" font-weight="700" letter-spacing="-1.4" fill="url(#nameGrad)">Ganindu Pabasara</text>
+
+      <rect x="2" y="192" width="132" height="2.6" rx="1.3" fill="url(#rule)"/>
+
+      <text x="0" y="231" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="500" fill="#9FB2CA">Computer Science Undergraduate
+        <tspan fill="#39465C"> &#160;&#8226;&#160; </tspan><tspan fill="#9FB2CA">University of Westminster</tspan>
+      </text>
+
+      <text x="0" y="274" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'SF Mono', Menlo, monospace" font-size="14" fill="#7E8FA6"><tspan fill="#56657D">&#8594;&#160;&#160;</tspan>full&#8209;stack&#160;development<tspan fill="#2E3A4D">&#160;&#160;/&#160;&#160;</tspan>software&#160;architecture<tspan fill="#2E3A4D">&#160;&#160;/&#160;&#160;</tspan>AI&#160;integrations</text>
+    </g>
+
+    <rect x="0" y="317.4" width="1200" height="2.6" fill="url(#baseline)"/>
+  </g>
+
+  <rect x="0.5" y="0.5" width="1199" height="319" rx="18" fill="none" stroke="#1B2330" stroke-width="1"/>
+</svg>

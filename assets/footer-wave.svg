@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="110" viewBox="0 0 1200 110" role="img" aria-label="Thanks for visiting">
+  <title>Thanks for visiting</title>
+  <defs>
+    <linearGradient id="fcard" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B0E14"/>
+      <stop offset="100%" stop-color="#070A0F"/>
+    </linearGradient>
+    <radialGradient id="fglow" cx="50%" cy="100%" r="70%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ftop" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#3B82F6" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="fclip"><rect x="0.5" y="0.5" width="1199" height="109" rx="16"/></clipPath>
+  </defs>
+  <rect x="0.5" y="0.5" width="1199" height="109" rx="16" fill="url(#fcard)"/>
+  <g clip-path="url(#fclip)">
+    <ellipse cx="600" cy="118" rx="520" ry="110" fill="url(#fglow)"/>
+    <rect x="0" y="0" width="1200" height="2" fill="url(#ftop)"/>
+    <text x="600" y="50" text-anchor="middle" font-family="'Segoe UI', Inter, -apple-system, Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#D8E6F5">Thanks for stopping by</text>
+    <text x="600" y="78" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, Menlo, monospace" font-size="13" fill="#6B7C94">building, breaking and learning &#8212; one commit at a time</text>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="109" rx="16" fill="none" stroke="#1B2330" stroke-width="1"/>
+</svg>
