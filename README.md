@@ -231,7 +231,7 @@ content layer I can edit without redeploying.
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats-topaz-three-94.vercel.app/api?username=Ganindu-ui&show_icons=true&include_all_commits=true&rank_icon=github&hide=stars,issues&hide_border=true&bg_color=0B0E14&title_color=22D3EE&icon_color=8B5CF6&text_color=9FB2CA&ring_color=22D3EE" alt="GitHub statistics for Ganindu-ui" />&nbsp;&nbsp;<img height="170" src="https://github-readme-stats-topaz-three-94.vercel.app/api/top-langs/?username=Ganindu-ui&layout=compact&langs_count=10&hide=c,c%2B%2B,powershell,cython,assembly,batchfile&hide_border=true&bg_color=0B0E14&title_color=22D3EE&text_color=9FB2CA" alt="Most used programming languages" />
+<img height="170" src="https://github-readme-stats-topaz-three-94.vercel.app/api?username=Ganindu-ui&show_icons=true&rank_icon=github&hide=stars,issues&hide_border=true&bg_color=0B0E14&title_color=22D3EE&icon_color=8B5CF6&text_color=9FB2CA&ring_color=22D3EE" alt="GitHub statistics for Ganindu-ui" />&nbsp;&nbsp;<img height="170" src="https://github-readme-stats-topaz-three-94.vercel.app/api/top-langs/?username=Ganindu-ui&layout=compact&langs_count=10&hide=c,c%2B%2B,powershell,cython,assembly,batchfile&hide_border=true&bg_color=0B0E14&title_color=22D3EE&text_color=9FB2CA" alt="Most used programming languages" />
 
 <br/><br/>
 
