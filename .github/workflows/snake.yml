@@ -34,8 +34,8 @@ jobs:
           github_user_name: ${{ github.repository_owner }}
           # The default GITHUB_TOKEN only sees PUBLIC contributions, which makes
           # the grid look sparse when most work lives in private repos.
-          # Add a classic PAT with the `read:user` scope as the SNAKE_TOKEN secret
-          # to include private contributions; falls back to the default token.
+          # SNAKE_TOKEN is a classic PAT (read:user scope) stored as a repo
+          # secret, so the grid includes private activity too.
           github_token: ${{ secrets.SNAKE_TOKEN || github.token }}
           # One file per line. Query params tune the palette to match the README accents.
           outputs: |
