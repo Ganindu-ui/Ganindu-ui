@@ -32,6 +32,11 @@ jobs:
         uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b
         with:
           github_user_name: ${{ github.repository_owner }}
+          # The default GITHUB_TOKEN only sees PUBLIC contributions, which makes
+          # the grid look sparse when most work lives in private repos.
+          # Add a classic PAT with the `read:user` scope as the SNAKE_TOKEN secret
+          # to include private contributions; falls back to the default token.
+          github_token: ${{ secrets.SNAKE_TOKEN || github.token }}
           # One file per line. Query params tune the palette to match the README accents.
           outputs: |
             dist/github-snake.svg?palette=github-light&color_snake=#7c3aed&color_dots=#ebedf0,#bfdbfe,#60a5fa,#2563eb,#1e40af
