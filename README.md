@@ -22,13 +22,56 @@
 
 ## &#9670;&nbsp; About Me
 
-I'm **Ganindu Pabasara**, a **Computer Science undergraduate** at the University of Westminster (studying through **IIT, Sri Lanka**) and a **Software Engineering Intern** at **eSupport Technologies**.
+<table width="100%">
+<tr>
+<td width="60%" valign="top">
 
-I focus on full-stack web development &mdash; crafting responsive interfaces, designing clean REST APIs, modelling relational databases, and shipping features that solve real problems. Day to day I work across **JavaScript, TypeScript, React, Python, Node.js, FastAPI, and SQL**, alongside Next.js, NestJS, Laravel, Supabase, and PostgreSQL.
+<img src="https://img.shields.io/badge/01-WHO%20I%20AM-0B0E14?style=flat-square&labelColor=0E3A4A" alt="01 — Who I Am" />
 
-> Beyond the UI, I care about how systems hold together end-to-end: API boundaries, schema design, authentication, access control, testing, and deployment &mdash; while actively exploring **RAG pipelines**, AI chatbots, and **multi-tenant architecture**.
+<p>I'm <b>Ganindu Pabasara</b>, a <b>Computer Science undergraduate</b> at the University of Westminster (studying through <b>IIT, Sri Lanka</b>) and a <b>Software Engineering Intern</b> at <b>eSupport Technologies</b>.</p>
 
-<br/>
+<p>I focus on full-stack web development &mdash; crafting responsive interfaces, designing clean REST APIs, modelling relational databases, and shipping features that solve practical problems. Day to day I work across <b>JavaScript, TypeScript, React, Python, Node.js, FastAPI, and SQL</b>, alongside Next.js, NestJS, Laravel, Supabase, and PostgreSQL.</p>
+
+<p>Beyond the interface, I care about how systems hold together end-to-end &mdash; API boundaries, schema structure, authentication, access control, testing, and deployment &mdash; while actively exploring <b>RAG pipelines</b>, AI chatbots, and <b>multi-tenant architecture</b>.</p>
+
+</td>
+<td width="40%" valign="top">
+
+<img src="https://img.shields.io/badge/02-AT%20A%20GLANCE-0B0E14?style=flat-square&labelColor=2A1B4E" alt="02 — At a Glance" />
+
+<p>
+<b>&#9656;&nbsp; Education</b><br/>
+<sub>BSc (Hons) Computer Science &middot; University of Westminster / IIT</sub>
+</p>
+
+<p>
+<b>&#9656;&nbsp; Current Role</b><br/>
+<sub>Software Engineering Intern @ eSupport Technologies</sub>
+</p>
+
+<p>
+<b>&#9656;&nbsp; Location</b><br/>
+<sub>Sri Lanka &middot; UTC+5:30</sub>
+</p>
+
+<p>
+<b>&#9656;&nbsp; Primary Focus</b><br/>
+<sub>Full-stack web development &middot; backend engineering</sub>
+</p>
+
+<p>
+<b>&#9656;&nbsp; Interests</b><br/>
+<sub>AI &amp; RAG systems &middot; software architecture &middot; developer tools</sub>
+</p>
+
+<p>
+<b>&#9656;&nbsp; Portfolio</b><br/>
+<sub><a href="https://ganindu-dev.vercel.app">ganindu-dev.vercel.app &rarr;</a></sub>
+</p>
+
+</td>
+</tr>
+</table>
 
 <div align="center">
 
@@ -36,44 +79,78 @@ I focus on full-stack web development &mdash; crafting responsive interfaces, de
 
 </div>
 
-<br/>
-
-<table width="100%">
-<tr>
-<td width="160"><b>Education</b></td>
-<td>BSc (Hons) Computer Science &mdash; University of Westminster / IIT Sri Lanka</td>
-</tr>
-<tr>
-<td><b>Current role</b></td>
-<td>Software Engineering Intern @ eSupport Technologies</td>
-</tr>
-<tr>
-<td><b>Location</b></td>
-<td>Sri Lanka (UTC+5:30)</td>
-</tr>
-<tr>
-<td><b>Primary focus</b></td>
-<td>Full-stack web development &middot; backend engineering</td>
-</tr>
-<tr>
-<td><b>Interests</b></td>
-<td>AI integrations &middot; RAG systems &middot; software architecture &middot; developer tools</td>
-</tr>
-<tr>
-<td><b>Portfolio</b></td>
-<td><a href="https://ganindu-dev.vercel.app">ganindu-dev.vercel.app</a></td>
-</tr>
-</table>
-
 <img src="./assets/divider.svg" alt="" width="100%" />
 
 ## &#9670;&nbsp; What I Work On
 
-- **Frontend development** &mdash; building responsive, accessible interfaces and interactive dashboards with React and modern CSS tooling.
-- **Backend development** &mdash; designing REST APIs, implementing application logic, handling authentication, and connecting services to databases.
-- **Database-driven applications** &mdash; modelling relational data and building features around products, users, inventory, sales, and business workflows.
-- **AI-powered features** &mdash; exploring document-based question answering, RAG workflows, chatbot integrations, and LLM-powered application features.
-- **Full-stack delivery** &mdash; connecting frontend and backend components, testing application flows, and deploying web applications.
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+
+<code>01</code>&nbsp; <b>Frontend Development</b>
+
+<p>Building responsive, accessible user interfaces and interactive dashboards with React, modern CSS tooling, and smooth component architecture.</p>
+
+<img src="https://img.shields.io/badge/React-0B0E14?style=flat-square&logo=react&logoColor=22D3EE" alt="React" />
+<img src="https://img.shields.io/badge/Next.js-0B0E14?style=flat-square&logo=nextdotjs&logoColor=FFFFFF" alt="Next.js" />
+<img src="https://img.shields.io/badge/Tailwind_CSS-0B0E14?style=flat-square&logo=tailwindcss&logoColor=38BDF8" alt="Tailwind CSS" />
+<img src="https://img.shields.io/badge/Framer_Motion-0B0E14?style=flat-square&logo=framer&logoColor=3B82F6" alt="Framer Motion" />
+
+</td>
+<td width="50%" valign="top">
+
+<code>02</code>&nbsp; <b>Backend &amp; APIs</b>
+
+<p>Designing structured REST APIs, implementing application logic, handling JWT authentication &amp; RBAC, and connecting backend services cleanly.</p>
+
+<img src="https://img.shields.io/badge/Node.js-0B0E14?style=flat-square&logo=nodedotjs&logoColor=22C55E" alt="Node.js" />
+<img src="https://img.shields.io/badge/NestJS-0B0E14?style=flat-square&logo=nestjs&logoColor=F43F5E" alt="NestJS" />
+<img src="https://img.shields.io/badge/FastAPI-0B0E14?style=flat-square&logo=fastapi&logoColor=22D3EE" alt="FastAPI" />
+<img src="https://img.shields.io/badge/Laravel-0B0E14?style=flat-square&logo=laravel&logoColor=FF2D20" alt="Laravel" />
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<code>03</code>&nbsp; <b>Database-Driven Applications</b>
+
+<p>Modelling relational schemas and building reliable workflows around users, products, inventory, sales, and multi-branch business operations.</p>
+
+<img src="https://img.shields.io/badge/PostgreSQL-0B0E14?style=flat-square&logo=postgresql&logoColor=8B5CF6" alt="PostgreSQL" />
+<img src="https://img.shields.io/badge/MySQL-0B0E14?style=flat-square&logo=mysql&logoColor=38BDF8" alt="MySQL" />
+<img src="https://img.shields.io/badge/Supabase-0B0E14?style=flat-square&logo=supabase&logoColor=3ECF8E" alt="Supabase" />
+<img src="https://img.shields.io/badge/Prisma-0B0E14?style=flat-square&logo=prisma&logoColor=9FB2CA" alt="Prisma" />
+
+</td>
+<td width="50%" valign="top">
+
+<code>04</code>&nbsp; <b>AI-Powered Features &amp; RAG</b>
+
+<p>Exploring document-based question answering, ingestion &amp; retrieval workflows, vector search, and server-side LLM chatbot integrations.</p>
+
+<img src="https://img.shields.io/badge/RAG_Pipelines-0B0E14?style=flat-square&logo=langchain&logoColor=3B82F6" alt="RAG Pipelines" />
+<img src="https://img.shields.io/badge/pgvector-0B0E14?style=flat-square&logo=postgresql&logoColor=8B5CF6" alt="pgvector" />
+<img src="https://img.shields.io/badge/Gemini-0B0E14?style=flat-square&logo=googlegemini&logoColor=22D3EE" alt="Google Gemini" />
+<img src="https://img.shields.io/badge/Claude-0B0E14?style=flat-square&logo=anthropic&logoColor=A78BFA" alt="Anthropic Claude" />
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+<code>05</code>&nbsp; <b>Full-Stack Delivery &amp; Architecture</b>
+
+<p>Connecting frontend and backend layers end-to-end, validating flows with API tests, enforcing clean tenant and service boundaries, and deploying production web applications.</p>
+
+<img src="https://img.shields.io/badge/GitHub_Actions-0B0E14?style=flat-square&logo=githubactions&logoColor=22D3EE" alt="GitHub Actions" />
+<img src="https://img.shields.io/badge/Postman-0B0E14?style=flat-square&logo=postman&logoColor=FF6C37" alt="Postman" />
+<img src="https://img.shields.io/badge/Vercel-0B0E14?style=flat-square&logo=vercel&logoColor=FFFFFF" alt="Vercel" />
+<img src="https://img.shields.io/badge/Render-0B0E14?style=flat-square&logo=render&logoColor=9FB2CA" alt="Render" />
+
+</td>
+</tr>
+</table>
 
 <img src="./assets/divider.svg" alt="" width="100%" />
 
