@@ -1,11 +1,11 @@
 <div align="center">
 
-<img src="./assets/hero-banner.svg" alt="Ganindu Pabasara — Software Engineering Intern and Computer Science Undergraduate" width="100%" />
+<img src="./assets/hero-banner.svg" alt="Ganindu Pabasara — Computer Science Undergraduate and Software Engineering Intern" width="100%" />
 
 <br/>
 
 <a href="https://ganindu-dev.vercel.app">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2600&pause=800&color=22D3EE&center=true&vCenter=true&width=720&height=46&lines=Software+Engineer+in+Progress;Full-Stack+Developer;Building+Practical+Software+Solutions;Exploring+AI-Powered+Applications" alt="Software Engineer in Progress / Full-Stack Developer / Building Practical Software Solutions / Exploring AI-Powered Applications" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2600&pause=800&color=22D3EE&center=true&vCenter=true&width=760&height=46&lines=Software+Engineering+Intern;Computer+Science+Undergraduate;Full-Stack+Web+Developer;Building+Useful+Software+and+AI+Applications" alt="Software Engineering Intern / Computer Science Undergraduate / Full-Stack Web Developer / Building Useful Software and AI Applications" />
 </a>
 
 <br/>
@@ -22,39 +22,60 @@
 
 ## &#9670;&nbsp; About Me
 
-I'm a **Computer Science undergraduate at the University of Westminster** (read at IIT, Sri Lanka) and a
-**Software Engineering Intern at eSupport Technologies**, where I build and ship production web applications
-as part of a development team.
+I'm **Ganindu Pabasara**, a **Computer Science undergraduate at the University of Westminster**, studying
+through the **Informatics Institute of Technology (IIT), Sri Lanka**, and a **Software Engineering Intern
+at eSupport Technologies**.
 
-Most of my work sits across the full stack — React and Next.js on the front, Node.js/NestJS, FastAPI and
-Laravel behind them, with PostgreSQL or MySQL underneath. Recently I've been spending more time on software
-architecture, multi-tenant system design and retrieval-augmented AI features.
+I'm interested in building software that solves practical problems. My main focus is full-stack web
+development: creating responsive user interfaces, developing APIs and backend services, connecting
+applications to databases, and turning requirements into features that people can actually use.
 
-What I care about is software that actually gets used: clear boundaries, readable code, and features that
-solve a real problem rather than just demo well.
+I work mainly with JavaScript, TypeScript, React, Python, Node.js, FastAPI, and SQL-based databases, and
+I've also worked with Next.js, NestJS, Laravel, Supabase, and PostgreSQL. Alongside application development,
+I'm exploring AI-powered applications, retrieval-augmented generation (RAG), chatbot integrations, and
+multi-tenant system architecture.
+
+I enjoy understanding how a system works beyond its interface &mdash; including API design, database
+structure, authentication, access control, and deployment &mdash; and I'm continually improving my software
+design, testing, and engineering practices through university work, internship experience, and personal
+projects.
 
 <table>
 <tr>
 <td width="150"><b>Education</b></td>
-<td>BSc (Hons) Computer Science &mdash; University of Westminster / IIT</td>
+<td>BSc (Hons) Computer Science &mdash; University of Westminster / IIT Sri Lanka</td>
 </tr>
 <tr>
-<td><b>Currently</b></td>
+<td><b>Current role</b></td>
 <td>Software Engineering Intern @ eSupport Technologies</td>
 </tr>
 <tr>
-<td><b>Based in</b></td>
+<td><b>Location</b></td>
 <td>Sri Lanka</td>
 </tr>
 <tr>
-<td><b>Focus</b></td>
-<td>Full-stack development &middot; software architecture &middot; AI integrations</td>
+<td><b>Primary focus</b></td>
+<td>Full-stack web development &middot; backend engineering</td>
+</tr>
+<tr>
+<td><b>Interests</b></td>
+<td>AI integrations &middot; RAG systems &middot; software architecture &middot; developer tools</td>
 </tr>
 <tr>
 <td><b>Portfolio</b></td>
 <td><a href="https://ganindu-dev.vercel.app">ganindu-dev.vercel.app</a></td>
 </tr>
 </table>
+
+<img src="./assets/divider.svg" alt="" width="100%" />
+
+## &#9670;&nbsp; What I Work On
+
+- **Frontend development** &mdash; building responsive, accessible interfaces and interactive dashboards with React and modern CSS tooling.
+- **Backend development** &mdash; designing REST APIs, implementing application logic, handling authentication, and connecting services to databases.
+- **Database-driven applications** &mdash; modelling relational data and building features around products, users, inventory, sales, and business workflows.
+- **AI-powered features** &mdash; exploring document-based question answering, RAG workflows, chatbot integrations, and LLM-powered application features.
+- **Full-stack delivery** &mdash; connecting frontend and backend components, testing application flows, and deploying web applications.
 
 <img src="./assets/divider.svg" alt="" width="100%" />
 
@@ -73,22 +94,26 @@ solve a real problem rather than just demo well.
 <table width="100%">
 <tr><td>
 
-### Liwexa &mdash; Legal-Tech Platform
+### Liwexa &mdash; Legal Technology Platform
 
 <img src="https://img.shields.io/badge/React-0B0E14?style=flat-square&logo=react&logoColor=22D3EE" alt="React" />
-<img src="https://img.shields.io/badge/Tailwind%20CSS-0B0E14?style=flat-square&logo=tailwindcss&logoColor=38BDF8" alt="Tailwind CSS" />
 <img src="https://img.shields.io/badge/Python-0B0E14?style=flat-square&logo=python&logoColor=3B82F6" alt="Python" />
+<img src="https://img.shields.io/badge/FastAPI-0B0E14?style=flat-square&logo=fastapi&logoColor=22D3EE" alt="FastAPI" />
 <img src="https://img.shields.io/badge/Supabase-0B0E14?style=flat-square&logo=supabase&logoColor=3ECF8E" alt="Supabase" />
 <img src="https://img.shields.io/badge/PostgreSQL-0B0E14?style=flat-square&logo=postgresql&logoColor=8B5CF6" alt="PostgreSQL" />
+<img src="https://img.shields.io/badge/LangChain%20%2F%20LangGraph-0B0E14?style=flat-square&logo=langchain&logoColor=22D3EE" alt="LangChain / LangGraph" />
 <img src="https://img.shields.io/badge/ongoing-0B0E14?style=flat-square&label=status&labelColor=0B0E14&color=22D3EE" alt="Status: ongoing" />
 
-A collaborative full-stack legal-tech platform for managing and previewing laws and court judgments,
-built by a team following structured development practices.
+A collaborative legal-tech platform designed to make Sri Lankan legal information easier to explore and work
+with, bringing together legal document management, previews, summarisation, and AI-assisted legal information
+retrieval.
 
-**My contribution** &mdash; frontend development: dynamic search, categorised filtering, and the
-interactive judgment preview system.
+- Developed frontend features for the administration area, including user-management interfaces connected to the application database
+- Worked on legal document preview experiences and the summarisation interface
+- Improved responsive layouts and usability across key application screens
+- Collaborated with the team on a full-stack workflow integrating AI-powered legal information features
 
-<sub>Live &rarr; <a href="https://liwexa.com">liwexa.com</a> &nbsp;&middot;&nbsp; Repository is private (team-owned)</sub>
+<sub>Platform &rarr; <a href="https://app.liwexa.com">app.liwexa.com</a> &nbsp;&middot;&nbsp; Source code is maintained in a private team repository</sub>
 
 </td></tr>
 </table>
@@ -96,7 +121,34 @@ interactive judgment preview system.
 <table width="100%">
 <tr><td>
 
-### Smart Inventory System
+### NexaBot &mdash; AI Chatbot SaaS
+
+<img src="https://img.shields.io/badge/NestJS-0B0E14?style=flat-square&logo=nestjs&logoColor=F43F5E" alt="NestJS" />
+<img src="https://img.shields.io/badge/PostgreSQL-0B0E14?style=flat-square&logo=postgresql&logoColor=3B82F6" alt="PostgreSQL" />
+<img src="https://img.shields.io/badge/pgvector-0B0E14?style=flat-square&logo=postgresql&logoColor=8B5CF6" alt="pgvector" />
+<img src="https://img.shields.io/badge/Redis-0B0E14?style=flat-square&logo=redis&logoColor=EF4444" alt="Redis" />
+<img src="https://img.shields.io/badge/LLM%20Integrations-0B0E14?style=flat-square&logo=googlegemini&logoColor=22D3EE" alt="LLM Integrations" />
+<img src="https://img.shields.io/badge/in%20development-0B0E14?style=flat-square&label=status&labelColor=0B0E14&color=8B5CF6" alt="Status: in development" />
+
+A multi-tenant chatbot platform focused on helping businesses create website assistants powered by their own
+knowledge bases, letting each organisation manage its assistant, upload knowledge sources, and serve relevant
+answers to visitors.
+
+- Planning tenant-aware application structure and strict access boundaries
+- Designing a document-ingestion pipeline: `extract -> clean -> chunk -> embed -> store`
+- Exploring semantic retrieval with PostgreSQL and `pgvector`
+- Separating chatbot configuration, knowledge management, and conversation services
+- Integrating LLM providers while keeping provider credentials strictly on the server
+
+<sub>In development &nbsp;&middot;&nbsp; Private repository</sub>
+
+</td></tr>
+</table>
+
+<table width="100%">
+<tr><td>
+
+### Smart Inventory Management System
 
 <img src="https://img.shields.io/badge/Python-0B0E14?style=flat-square&logo=python&logoColor=3B82F6" alt="Python" />
 <img src="https://img.shields.io/badge/FastAPI-0B0E14?style=flat-square&logo=fastapi&logoColor=22D3EE" alt="FastAPI" />
@@ -105,16 +157,39 @@ interactive judgment preview system.
 <img src="https://img.shields.io/badge/Material%20UI-0B0E14?style=flat-square&logo=mui&logoColor=3B82F6" alt="Material UI" />
 <img src="https://img.shields.io/badge/PostgreSQL-0B0E14?style=flat-square&logo=postgresql&logoColor=8B5CF6" alt="PostgreSQL" />
 
-A full-stack inventory management system for tracking products, stock levels and sales, with a secure
-API and a role-aware dashboard.
+A full-stack inventory application designed around day-to-day business operations, covering product
+management, stock tracking, sales recording, and branch-level workflows.
 
-- JWT authentication with bcrypt password hashing and role-based access (admin / staff)
-- REST API split into `users`, `products`, `sales` and `branches` routers
-- Product and stock CRUD, sales recording and multi-branch management
-- React + Material UI dashboard with Recharts visualisations
-- Auto-generated Swagger documentation, plus a scripted API test suite
+- JWT authentication with bcrypt password hashing and role-based access (`admin` / `staff`)
+- Structured FastAPI REST backend split into `users`, `products`, `sales`, and `branches` routers
+- React + Material UI dashboard with Recharts visualisations and management screens
+- Relational database models, auto-generated Swagger docs, and a scripted API test suite
 
 <sub>Code &rarr; <a href="https://github.com/Ganindu-ui/Smart-inventory-System">github.com/Ganindu-ui/Smart-inventory-System</a></sub>
+
+</td></tr>
+</table>
+
+<table width="100%">
+<tr><td>
+
+### Ganindu.Dev &mdash; Personal Developer Portfolio
+
+<img src="https://img.shields.io/badge/React-0B0E14?style=flat-square&logo=react&logoColor=22D3EE" alt="React" />
+<img src="https://img.shields.io/badge/Vite-0B0E14?style=flat-square&logo=vite&logoColor=8B5CF6" alt="Vite" />
+<img src="https://img.shields.io/badge/Framer%20Motion-0B0E14?style=flat-square&logo=framer&logoColor=3B82F6" alt="Framer Motion" />
+<img src="https://img.shields.io/badge/CSS-0B0E14?style=flat-square&logo=css&logoColor=9FB2CA" alt="CSS" />
+<img src="https://img.shields.io/badge/Vercel-0B0E14?style=flat-square&logo=vercel&logoColor=FFFFFF" alt="Vercel" />
+
+My personal portfolio website &mdash; a responsive React single-page application showcasing my background,
+development work, technical interests, and selected projects.
+
+- Built as an animated SPA with React, Vite, and Framer Motion
+- Organised portfolio data through React Context so projects, skills, and certificates are easy to maintain
+- PIN-gated admin dashboard with paste-or-drop image uploads for updating content in place
+- Responsive section layouts across desktop and mobile screens
+
+<sub>Live &rarr; <a href="https://ganindu-dev.vercel.app">ganindu-dev.vercel.app</a> &nbsp;&middot;&nbsp; Code &rarr; <a href="https://github.com/Ganindu-ui/ganindu-portfolio">github.com/Ganindu-ui/ganindu-portfolio</a></sub>
 
 </td></tr>
 </table>
@@ -129,59 +204,45 @@ API and a role-aware dashboard.
 <img src="https://img.shields.io/badge/Grizzly%20HTTP-0B0E14?style=flat-square&logo=apache&logoColor=8B5CF6" alt="Grizzly HTTP server" />
 <img src="https://img.shields.io/badge/Maven-0B0E14?style=flat-square&logo=apachemaven&logoColor=9FB2CA" alt="Maven" />
 
-A RESTful API for a Smart Campus initiative, managing rooms, sensors and sensor readings across campus
-infrastructure. Built for the *Client&ndash;Server Architectures* module at the University of Westminster.
+A Java REST API built for the *Client&ndash;Server Architectures* module at the University of Westminster,
+modelling rooms, sensors, and sensor readings across smart-campus infrastructure.
 
 - Resource-oriented design: `/rooms`, `/sensors`, `/sensors/{id}/readings`, plus a discovery endpoint
-- Domain exceptions mapped to structured error responses
-  (`RoomNotEmpty`, `SensorUnavailable`, `LinkedResourceNotFound`)
+- Structured error handling for domain exceptions (`RoomNotEmpty`, `SensorUnavailable`, `LinkedResourceNotFound`)
 - Request logging filter and a global exception mapper
-- Packaged and run with Maven on an embedded Grizzly server
+- Packaged and run using Maven with an embedded Grizzly HTTP server
 
 <sub>Code &rarr; <a href="https://github.com/Ganindu-ui/Smart-Campus-API_">github.com/Ganindu-ui/Smart-Campus-API_</a></sub>
 
 </td></tr>
 </table>
 
-<table width="100%">
-<tr><td>
-
-### Developer Portfolio
-
-<img src="https://img.shields.io/badge/React-0B0E14?style=flat-square&logo=react&logoColor=22D3EE" alt="React" />
-<img src="https://img.shields.io/badge/Vite-0B0E14?style=flat-square&logo=vite&logoColor=8B5CF6" alt="Vite" />
-<img src="https://img.shields.io/badge/Framer%20Motion-0B0E14?style=flat-square&logo=framer&logoColor=3B82F6" alt="Framer Motion" />
-<img src="https://img.shields.io/badge/CSS-0B0E14?style=flat-square&logo=css&logoColor=9FB2CA" alt="CSS" />
-
-My personal portfolio &mdash; a React single-page application with motion-driven section transitions and a
-content layer I can edit without redeploying.
-
-- Animated SPA built with React + Vite and Framer Motion
-- Content driven through React Context, so projects, skills and certificates are data rather than markup
-- PIN-gated admin dashboard for editing profile, projects, skills and certificates in place
-- Paste-or-drop image uploads for project screenshots
-
-<sub>Live &rarr; <a href="https://ganindu-dev.vercel.app">ganindu-dev.vercel.app</a> &nbsp;&middot;&nbsp; Code &rarr; <a href="https://github.com/Ganindu-ui/ganindu-portfolio">github.com/Ganindu-ui/ganindu-portfolio</a></sub>
-
-</td></tr>
-</table>
-
-<details>
-<summary><b>More work</b></summary>
+<details open>
+<summary><b>More Projects</b></summary>
 
 <br/>
 
 | Project | Stack | Links |
 | :--- | :--- | :--- |
-| **WGS Gas Systems** &mdash; website and admin panel for an LPG engineering company | React 19, Vite, Framer Motion, Supabase | [Live](https://wgs-gas-systems.vercel.app) &middot; [Code](https://github.com/Ganindu-ui/WGS_Gas_Systems) |
+| **WGS Gas Systems** &mdash; business website and admin panel for a gas engineering &amp; installation service provider | React, Vite, Framer Motion, Supabase | [Live](https://wgs-gas-systems.vercel.app) &middot; [Code](https://github.com/Ganindu-ui/WGS_Gas_Systems) |
+| **Traffic Data Analyzer** &mdash; Python desktop application for traffic survey CSV datasets, summaries, and Tkinter canvas histograms | Python, Tkinter | [Code](https://github.com/Ganindu-ui/Python-based-traffic-data-analysis-system) |
 | **Mitsi's Delicious** &mdash; front-end build for a food brand | React, Vite, CSS | [Live](https://mitsi-s-delicious.vercel.app) &middot; [Code](https://github.com/Ganindu-ui/Mitsi-s-Delicious-) |
-| **Traffic Data Analyzer** &mdash; desktop tool for traffic survey datasets | Python, Tkinter | [Code](https://github.com/Ganindu-ui/Python-based-traffic-data-analysis-system) |
 
 </details>
 
 <img src="./assets/divider.svg" alt="" width="100%" />
 
-## &#9670;&nbsp; Contribution Snake
+## &#9670;&nbsp; Currently Learning &amp; Improving
+
+- **Software architecture** &mdash; designing maintainable backend services, clear boundaries, and scalable application structures.
+- **AI application engineering** &mdash; deepening my understanding of RAG pipelines, embeddings, vector search, and reliable chatbot integrations.
+- **Backend development** &mdash; going deeper into API design, authentication, authorisation, database design, and multi-tenant systems.
+- **Testing and quality** &mdash; building stronger habits around automated testing, debugging, and validating application behaviour.
+- **Deployment and CI/CD** &mdash; improving development workflows and delivering changes more reliably.
+
+<img src="./assets/divider.svg" alt="" width="100%" />
+
+## &#9670;&nbsp; GitHub Contribution Snake
 
 <div align="center">
 
@@ -211,28 +272,19 @@ content layer I can edit without redeploying.
 
 <img src="./assets/divider.svg" alt="" width="100%" />
 
-## &#9670;&nbsp; Currently Building
-
-- **NexaBot** &mdash; a multi-tenant AI chatbot SaaS with an integrated RAG system: a document ingestion
-  pipeline (extract &rarr; clean &rarr; chunk &rarr; embed &rarr; store) indexing into PostgreSQL `pgvector`,
-  tenant-isolated retrieval behind a confidence gate, and a provider abstraction so either Gemini or Claude
-  can power chat without the API key leaving the server.
-  <sub>NestJS &middot; PostgreSQL &middot; Redis &middot; pgvector &nbsp;|&nbsp; private repository</sub>
-- **Backend engineering** &mdash; going deeper on multi-tenant isolation, row-level security and clean
-  service boundaries.
-- **Software architecture** &mdash; learning to structure systems so new features stay cheap to add.
-- **Testing and CI** &mdash; building out automated test coverage and GitHub Actions pipelines.
-
-<img src="./assets/divider.svg" alt="" width="100%" />
-
-## &#9670;&nbsp; Connect With Me
+## &#9670;&nbsp; Let's Connect
 
 <div align="center">
+
+I'm interested in connecting with developers, engineers, and teams working on useful web applications,
+backend systems, and AI-powered products.
+
+<br/>
 
 <a href="https://ganindu-dev.vercel.app"><img src="./assets/social/portfolio.svg" alt="Personal portfolio" height="46" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/ganindu-wickramasinghe/"><img src="./assets/social/linkedin.svg" alt="LinkedIn profile" height="46" /></a>&nbsp;&nbsp;<a href="https://github.com/Ganindu-ui"><img src="./assets/social/github.svg" alt="GitHub profile" height="46" /></a>&nbsp;&nbsp;<a href="mailto:ganindupabasara01@gmail.com"><img src="./assets/social/email.svg" alt="Send an email" height="46" /></a>
 
 <br/><br/>
 
-<img src="./assets/footer-wave.svg" alt="Thanks for stopping by" width="100%" />
+<img src="./assets/footer-wave.svg" alt="Thanks for visiting my GitHub profile" width="100%" />
 
 </div>
