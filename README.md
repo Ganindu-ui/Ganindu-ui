@@ -24,58 +24,29 @@
 
 <img src="./assets/divider.svg" alt="" width="100%" />
 
-## &#9670;&nbsp; About Me
+<h2 align="center">&#9670;&nbsp; About Me &nbsp;&#9670;</h2>
 
-<table width="100%">
-<tr>
-<td width="60%" valign="top">
+<div align="center">
 
-<img src="https://img.shields.io/badge/01-WHO%20I%20AM-0B0E14?style=flat-square&labelColor=0E3A4A" alt="01 — Who I Am" />
+**Full-Stack Developer &nbsp;&middot;&nbsp; Software Engineering Intern &nbsp;&middot;&nbsp; CS Undergraduate**
 
-<p>I'm <b>Ganindu Pabasara</b>, a <b>Computer Science undergraduate</b> at the University of Westminster (studying through <b>IIT, Sri Lanka</b>) and a <b>Software Engineering Intern</b> at <b>eSupport Technologies</b>.</p>
+<br/>
 
-<p>I focus on full-stack web development &mdash; crafting responsive interfaces, designing clean REST APIs, modelling relational databases, and shipping features that solve practical problems. Day to day I work across <b>JavaScript, TypeScript, React, Python, Node.js, FastAPI, and SQL</b>, alongside Next.js, NestJS, Laravel, Supabase, and PostgreSQL.</p>
+I'm **Ganindu Pabasara**, a Computer Science undergraduate at the **University of Westminster** (studying through **IIT, Sri Lanka**) and a Software Engineering Intern at **eSupport Technologies**. I build practical full-stack software &mdash; responsive UIs, clean REST APIs, relational databases, and reliable deployments &mdash; while exploring **RAG pipelines**, AI chatbots, and **multi-tenant architecture**.
 
-<p>Beyond the interface, I care about how systems hold together end-to-end &mdash; API boundaries, schema structure, authentication, access control, testing, and deployment &mdash; while actively exploring <b>RAG pipelines</b>, AI chatbots, and <b>multi-tenant architecture</b>.</p>
+</div>
 
-</td>
-<td width="40%" valign="top">
-
-<img src="https://img.shields.io/badge/02-AT%20A%20GLANCE-0B0E14?style=flat-square&labelColor=2A1B4E" alt="02 — At a Glance" />
-
-<p>
-<b>&#9656;&nbsp; Education</b><br/>
-<sub>BSc (Hons) Computer Science &middot; University of Westminster / IIT</sub>
-</p>
-
-<p>
-<b>&#9656;&nbsp; Current Role</b><br/>
-<sub>Software Engineering Intern @ eSupport Technologies</sub>
-</p>
-
-<p>
-<b>&#9656;&nbsp; Location</b><br/>
-<sub>Sri Lanka &middot; UTC+5:30</sub>
-</p>
-
-<p>
-<b>&#9656;&nbsp; Primary Focus</b><br/>
-<sub>Full-stack web development &middot; backend engineering</sub>
-</p>
-
-<p>
-<b>&#9656;&nbsp; Interests</b><br/>
-<sub>AI &amp; RAG systems &middot; software architecture &middot; developer tools</sub>
-</p>
-
-<p>
-<b>&#9656;&nbsp; Portfolio</b><br/>
-<sub><a href="https://ganindu-dev.vercel.app">ganindu-dev.vercel.app &rarr;</a></sub>
-</p>
-
-</td>
-</tr>
-</table>
+```ts
+const ganindu = {
+  role:      "Software Engineering Intern @ eSupport Technologies",
+  education: "BSc (Hons) Computer Science — University of Westminster / IIT Sri Lanka",
+  location:  "Sri Lanka (UTC+5:30)",
+  coreStack: ["JavaScript", "TypeScript", "React", "Next.js", "Node.js", "NestJS", "Python", "FastAPI", "PostgreSQL"],
+  exploring: ["RAG Pipelines", "pgvector", "AI Chatbots", "Multi-Tenant Architecture"],
+  mindset:   "Understand the whole system — UI, API, auth, schema, testing & deployment.",
+  portfolio: "https://ganindu-dev.vercel.app",
+};
+```
 
 <div align="center">
 
@@ -85,7 +56,7 @@
 
 <img src="./assets/divider.svg" alt="" width="100%" />
 
-## &#9670;&nbsp; What I Work On
+<h2 align="center">&#9670;&nbsp; What I Work On &nbsp;&#9670;</h2>
 
 <table width="100%">
 <tr>
@@ -158,7 +129,7 @@
 
 <img src="./assets/divider.svg" alt="" width="100%" />
 
-## &#9670;&nbsp; Technology Stack
+<h2 align="center">&#9670;&nbsp; Technology Stack &nbsp;&#9670;</h2>
 
 <div align="center">
 
@@ -168,7 +139,7 @@
 
 <img src="./assets/divider.svg" alt="" width="100%" />
 
-## &#9670;&nbsp; Featured Projects
+<h2 align="center">&#9670;&nbsp; Featured Projects &nbsp;&#9670;</h2>
 
 <table width="100%">
 <tr><td>
@@ -311,7 +282,7 @@ modelling rooms, sensors, and sensor readings across smart-campus infrastructure
 
 <img src="./assets/divider.svg" alt="" width="100%" />
 
-## &#9670;&nbsp; Currently Learning &amp; Improving
+<h2 align="center">&#9670;&nbsp; Currently Learning &amp; Improving &nbsp;&#9670;</h2>
 
 - **Software architecture** &mdash; designing maintainable backend services, clear boundaries, and scalable application structures.
 - **AI application engineering** &mdash; deepening my understanding of RAG pipelines, embeddings, vector search, and reliable chatbot integrations.
@@ -321,7 +292,7 @@ modelling rooms, sensors, and sensor readings across smart-campus infrastructure
 
 <img src="./assets/divider.svg" alt="" width="100%" />
 
-## &#9670;&nbsp; GitHub Contribution Snake
+<h2 align="center">&#9670;&nbsp; GitHub Contribution Snake &nbsp;&#9670;</h2>
 
 <div align="center">
 
@@ -337,7 +308,7 @@ modelling rooms, sensors, and sensor readings across smart-campus infrastructure
 
 <img src="./assets/divider.svg" alt="" width="100%" />
 
-## &#9670;&nbsp; GitHub Statistics
+<h2 align="center">&#9670;&nbsp; GitHub Statistics &nbsp;&#9670;</h2>
 
 <div align="center">
 
@@ -351,7 +322,7 @@ modelling rooms, sensors, and sensor readings across smart-campus infrastructure
 
 <img src="./assets/divider.svg" alt="" width="100%" />
 
-## &#9670;&nbsp; Let's Connect
+<h2 align="center">&#9670;&nbsp; Let's Connect &nbsp;&#9670;</h2>
 
 <div align="center">
 
