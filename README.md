@@ -22,50 +22,15 @@
 
 ## &#9670;&nbsp; About Me
 
-I'm **Ganindu Pabasara**, a **Computer Science undergraduate at the University of Westminster**, studying
-through the **Informatics Institute of Technology (IIT), Sri Lanka**, and a **Software Engineering Intern
-at eSupport Technologies**.
+<div align="center">
 
-I'm interested in building software that solves practical problems. My main focus is full-stack web
-development: creating responsive user interfaces, developing APIs and backend services, connecting
-applications to databases, and turning requirements into features that people can actually use.
+<a href="https://ganindu-dev.vercel.app">
+  <img src="./assets/about-me.svg" alt="About Ganindu Pabasara — Computer Science undergraduate at University of Westminster (IIT Sri Lanka), Software Engineering Intern at eSupport Technologies, full-stack web developer and AI/RAG builder" width="100%" />
+</a>
 
-I work mainly with JavaScript, TypeScript, React, Python, Node.js, FastAPI, and SQL-based databases, and
-I've also worked with Next.js, NestJS, Laravel, Supabase, and PostgreSQL. Alongside application development,
-I'm exploring AI-powered applications, retrieval-augmented generation (RAG), chatbot integrations, and
-multi-tenant system architecture.
+<sub>Portfolio &rarr; <a href="https://ganindu-dev.vercel.app">ganindu-dev.vercel.app</a> &nbsp;&middot;&nbsp; BSc (Hons) Computer Science (Westminster / IIT) &nbsp;&middot;&nbsp; Software Engineering Intern @ eSupport Technologies</sub>
 
-I enjoy understanding how a system works beyond its interface &mdash; including API design, database
-structure, authentication, access control, and deployment &mdash; and I'm continually improving my software
-design, testing, and engineering practices through university work, internship experience, and personal
-projects.
-
-<table>
-<tr>
-<td width="150"><b>Education</b></td>
-<td>BSc (Hons) Computer Science &mdash; University of Westminster / IIT Sri Lanka</td>
-</tr>
-<tr>
-<td><b>Current role</b></td>
-<td>Software Engineering Intern @ eSupport Technologies</td>
-</tr>
-<tr>
-<td><b>Location</b></td>
-<td>Sri Lanka</td>
-</tr>
-<tr>
-<td><b>Primary focus</b></td>
-<td>Full-stack web development &middot; backend engineering</td>
-</tr>
-<tr>
-<td><b>Interests</b></td>
-<td>AI integrations &middot; RAG systems &middot; software architecture &middot; developer tools</td>
-</tr>
-<tr>
-<td><b>Portfolio</b></td>
-<td><a href="https://ganindu-dev.vercel.app">ganindu-dev.vercel.app</a></td>
-</tr>
-</table>
+</div>
 
 <img src="./assets/divider.svg" alt="" width="100%" />
 
