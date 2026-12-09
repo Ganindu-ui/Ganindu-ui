@@ -60,41 +60,11 @@ solve a real problem rather than just demo well.
 
 ## &#9670;&nbsp; Technology Stack
 
-<table>
-<tr>
-<td width="180" align="right"><b>Languages</b></td>
-<td><img src="https://skillicons.dev/icons?i=js,ts,python,java,php,html,css&theme=dark&perline=7" alt="JavaScript, TypeScript, Python, Java, PHP, HTML5, CSS3" /></td>
-</tr>
-<tr>
-<td align="right"><b>Frontend</b></td>
-<td><img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,redux,materialui&theme=dark&perline=7" alt="React, Next.js, Vite, Tailwind CSS, Redux Toolkit, Material UI" /></td>
-</tr>
-<tr>
-<td align="right"><b>Backend</b></td>
-<td><img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,fastapi,laravel,prisma&theme=dark&perline=7" alt="Node.js, Express, NestJS, FastAPI, Laravel, Prisma" /></td>
-</tr>
-<tr>
-<td align="right"><b>Databases</b></td>
-<td><img src="https://skillicons.dev/icons?i=postgres,mysql,supabase,sqlite,mongodb,redis&theme=dark&perline=7" alt="PostgreSQL, MySQL, Supabase, SQLite, MongoDB, Redis" /></td>
-</tr>
-<tr>
-<td align="right"><b>AI&nbsp;&amp;&nbsp;Retrieval</b></td>
-<td>
-<img src="https://img.shields.io/badge/Google%20Gemini-0B0E14?style=flat-square&logo=googlegemini&logoColor=22D3EE" alt="Google Gemini" />
-<img src="https://img.shields.io/badge/Anthropic%20Claude-0B0E14?style=flat-square&logo=anthropic&logoColor=8B5CF6" alt="Anthropic Claude" />
-<img src="https://img.shields.io/badge/RAG%20Pipelines-0B0E14?style=flat-square&logo=langchain&logoColor=3B82F6" alt="RAG pipelines" />
-<img src="https://img.shields.io/badge/pgvector-0B0E14?style=flat-square&logo=postgresql&logoColor=9FB2CA" alt="pgvector" />
-</td>
-</tr>
-<tr>
-<td align="right"><b>Tooling</b></td>
-<td><img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode,figma,vercel,maven&theme=dark&perline=7" alt="Git, GitHub, GitHub Actions, VS Code, Figma, Vercel, Maven" /></td>
-</tr>
-<tr>
-<td align="right"><b>Exploring</b></td>
-<td><img src="https://skillicons.dev/icons?i=docker,aws,threejs,arduino&theme=dark&perline=7" alt="Currently learning Docker, AWS, Three.js and Arduino" /></td>
-</tr>
-</table>
+<div align="center">
+
+<img src="./assets/tech-stack.svg" alt="Animated Technology Stack Architecture — Languages, Frontend, Backend, Databases, AI &amp; Retrieval, Tooling, and Exploring" width="100%" />
+
+</div>
 
 <img src="./assets/divider.svg" alt="" width="100%" />
 
