@@ -32,11 +32,38 @@ I focus on full-stack web development &mdash; crafting responsive interfaces, de
 
 <div align="center">
 
-<a href="https://ganindu-dev.vercel.app">
-  <img src="./assets/about-me.svg" alt="At a Glance — BSc (Hons) Computer Science, Software Engineering Intern at eSupport Technologies, Sri Lanka, Full-Stack and Backend, RAG and Multi-Tenant Architecture, Portfolio ganindu-dev.vercel.app" width="100%" />
-</a>
+<img src="./assets/about-flow.svg" alt="End-to-End Engineering Flow — UI / UX, REST APIs, Auth, Data and RAG, Deploy" width="100%" />
 
 </div>
+
+<br/>
+
+<table width="100%">
+<tr>
+<td width="160"><b>Education</b></td>
+<td>BSc (Hons) Computer Science &mdash; University of Westminster / IIT Sri Lanka</td>
+</tr>
+<tr>
+<td><b>Current role</b></td>
+<td>Software Engineering Intern @ eSupport Technologies</td>
+</tr>
+<tr>
+<td><b>Location</b></td>
+<td>Sri Lanka (UTC+5:30)</td>
+</tr>
+<tr>
+<td><b>Primary focus</b></td>
+<td>Full-stack web development &middot; backend engineering</td>
+</tr>
+<tr>
+<td><b>Interests</b></td>
+<td>AI integrations &middot; RAG systems &middot; software architecture &middot; developer tools</td>
+</tr>
+<tr>
+<td><b>Portfolio</b></td>
+<td><a href="https://ganindu-dev.vercel.app">ganindu-dev.vercel.app</a></td>
+</tr>
+</table>
 
 <img src="./assets/divider.svg" alt="" width="100%" />
 

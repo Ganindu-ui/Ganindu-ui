@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="136" viewBox="0 0 900 136" role="img" aria-label="End-to-end full-stack engineering flow: UI and UX, REST APIs, Auth, Data and RAG, Deploy">
+  <title>End-to-End Engineering Flow</title>
+  <defs>
+    <linearGradient id="afCard" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B0E14"/>
+      <stop offset="55%" stop-color="#0A0D13"/>
+      <stop offset="100%" stop-color="#070A0F"/>
+    </linearGradient>
+    <linearGradient id="afPill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#121B2D"/>
+      <stop offset="100%" stop-color="#0B111E"/>
+    </linearGradient>
+    <radialGradient id="afGlowCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="afGlowPurple" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="afFlow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="50%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <linearGradient id="afScan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#22D3EE" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="afRail" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0"/>
+      <stop offset="28%" stop-color="#22D3EE" stop-opacity="0.85"/>
+      <stop offset="65%" stop-color="#3B82F6" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="afDots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#8FA6C4" fill-opacity="0.075"/>
+    </pattern>
+    <clipPath id="afClip">
+      <rect x="0.5" y="0.5" width="899" height="135" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="899" height="135" rx="16" fill="url(#afCard)"/>
+
+  <g clip-path="url(#afClip)">
+    <rect width="900" height="136" fill="url(#afDots)"/>
+    <ellipse cx="140" cy="30" rx="280" ry="120" fill="url(#afGlowCyan)">
+      <animate attributeName="cx" values="110;210;110" dur="12s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse cx="770" cy="115" rx="280" ry="120" fill="url(#afGlowPurple)">
+      <animate attributeName="cx" values="790;690;790" dur="14s" repeatCount="indefinite"/>
+    </ellipse>
+
+    <!-- Minimal top bar -->
+    <rect x="24" y="20" width="5" height="14" rx="2.5" fill="#22D3EE">
+      <animate attributeName="opacity" values="1;0.45;1" dur="2.4s" repeatCount="indefinite"/>
+    </rect>
+    <text x="38" y="31.5" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="2.2" fill="#67E8F9">END-TO-END ENGINEERING FLOW</text>
+
+    <g transform="translate(684 16)">
+      <rect width="192" height="22" rx="11" fill="#0D1524" stroke="#1E2D45" stroke-width="1"/>
+      <circle cx="14" cy="11" r="3" fill="#22D3EE">
+        <animate attributeName="opacity" values="1;0.3;1" dur="2.2s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="14" cy="11" r="5.5" fill="none" stroke="#22D3EE" stroke-width="1" opacity="0.55">
+        <animate attributeName="r" values="3;8;3" dur="2.2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.7;0;0.7" dur="2.2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="26" y="14.8" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="10.8" font-weight="600" letter-spacing="0.6" fill="#DCE8F6">FULL-STACK &#183; AI &#183; LK</text>
+    </g>
+
+    <!-- Connecting laser track behind pills -->
+    <line x1="96" y1="84" x2="804" y2="84" stroke="#1B2840" stroke-width="2.4"/>
+    <line x1="96" y1="84" x2="804" y2="84" stroke="url(#afFlow)" stroke-width="2.4" stroke-dasharray="10 14" opacity="0.8">
+      <animate attributeName="stroke-dashoffset" values="24;0" dur="1.2s" repeatCount="indefinite"/>
+    </line>
+    <!-- Traveling glowing energy packet -->
+    <circle cy="84" r="8.5" fill="#22D3EE" fill-opacity="0.28">
+      <animate attributeName="cx" values="96;804" dur="4.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cy="84" r="3.8" fill="#67E8F9">
+      <animate attributeName="cx" values="96;804" dur="4.5s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- 5 Bold High-Contrast Stage Pills (1:1 Native Scale, Crisp White Text) -->
+    <!-- Stage 1: UI / UX -->
+    <g transform="translate(24 62)">
+      <rect width="144" height="44" rx="11" fill="url(#afPill)" stroke="#22D3EE" stroke-opacity="0.55" stroke-width="1.3"/>
+      <rect width="144" height="44" rx="11" fill="#22D3EE" fill-opacity="0">
+        <animate attributeName="fill-opacity" values="0;0.18;0;0" keyTimes="0;0.1;0.26;1" dur="4.5s" begin="0s" repeatCount="indefinite"/>
+      </rect>
+      <circle cx="22" cy="22" r="4" fill="#22D3EE">
+        <animate attributeName="opacity" values="1;0.4;1" dur="4.5s" begin="0s" repeatCount="indefinite"/>
+      </circle>
+      <text x="80" y="27" text-anchor="middle" font-family="'Segoe UI', Inter, -apple-system, Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#FFFFFF">UI / UX</text>
+    </g>
+
+    <!-- Stage 2: REST APIs -->
+    <g transform="translate(201 62)">
+      <rect width="144" height="44" rx="11" fill="url(#afPill)" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1.3"/>
+      <rect width="144" height="44" rx="11" fill="#38BDF8" fill-opacity="0">
+        <animate attributeName="fill-opacity" values="0;0.18;0;0" keyTimes="0;0.1;0.26;1" dur="4.5s" begin="1.12s" repeatCount="indefinite"/>
+      </rect>
+      <circle cx="20" cy="22" r="4" fill="#38BDF8">
+        <animate attributeName="opacity" values="0.4;1;0.4" dur="4.5s" begin="1.12s" repeatCount="indefinite"/>
+      </circle>
+      <text x="80" y="27" text-anchor="middle" font-family="'Segoe UI', Inter, -apple-system, Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#FFFFFF">REST APIs</text>
+    </g>
+
+    <!-- Stage 3: Auth -->
+    <g transform="translate(378 62)">
+      <rect width="144" height="44" rx="11" fill="url(#afPill)" stroke="#3B82F6" stroke-opacity="0.55" stroke-width="1.3"/>
+      <rect width="144" height="44" rx="11" fill="#3B82F6" fill-opacity="0">
+        <animate attributeName="fill-opacity" values="0;0.18;0;0" keyTimes="0;0.1;0.26;1" dur="4.5s" begin="2.25s" repeatCount="indefinite"/>
+      </rect>
+      <circle cx="22" cy="22" r="4" fill="#60A5FA">
+        <animate attributeName="opacity" values="0.4;1;0.4" dur="4.5s" begin="2.25s" repeatCount="indefinite"/>
+      </circle>
+      <text x="80" y="27" text-anchor="middle" font-family="'Segoe UI', Inter, -apple-system, Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#FFFFFF">Auth</text>
+    </g>
+
+    <!-- Stage 4: Data & RAG -->
+    <g transform="translate(555 62)">
+      <rect width="144" height="44" rx="11" fill="url(#afPill)" stroke="#8B5CF6" stroke-opacity="0.55" stroke-width="1.3"/>
+      <rect width="144" height="44" rx="11" fill="#8B5CF6" fill-opacity="0">
+        <animate attributeName="fill-opacity" values="0;0.18;0;0" keyTimes="0;0.1;0.26;1" dur="4.5s" begin="3.37s" repeatCount="indefinite"/>
+      </rect>
+      <circle cx="19" cy="22" r="4" fill="#A78BFA">
+        <animate attributeName="opacity" values="0.4;1;0.4" dur="4.5s" begin="3.37s" repeatCount="indefinite"/>
+      </circle>
+      <text x="81" y="27" text-anchor="middle" font-family="'Segoe UI', Inter, -apple-system, Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#FFFFFF">Data &amp; RAG</text>
+    </g>
+
+    <!-- Stage 5: Deploy -->
+    <g transform="translate(732 62)">
+      <rect width="144" height="44" rx="11" fill="url(#afPill)" stroke="#2DD4BF" stroke-opacity="0.55" stroke-width="1.3"/>
+      <rect width="144" height="44" rx="11" fill="#2DD4BF" fill-opacity="0">
+        <animate attributeName="fill-opacity" values="0;0.18;0;0" keyTimes="0;0.1;0.26;1" dur="4.5s" begin="4.25s" repeatCount="indefinite"/>
+      </rect>
+      <circle cx="22" cy="22" r="4" fill="#2DD4BF">
+        <animate attributeName="opacity" values="0.4;1;0.4" dur="4.5s" begin="4.25s" repeatCount="indefinite"/>
+      </circle>
+      <text x="80" y="27" text-anchor="middle" font-family="'Segoe UI', Inter, -apple-system, Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#FFFFFF">Deploy</text>
+    </g>
+
+    <!-- Bottom signature rail -->
+    <rect x="0" y="133.4" width="900" height="2.6" fill="url(#afRail)"/>
+    <rect x="-100" y="132.8" width="100" height="3.2" rx="1.6" fill="url(#afScan)">
+      <animate attributeName="x" values="-100;900" dur="4.5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Crisp outer border + gliding perimeter beam -->
+  <rect x="0.5" y="0.5" width="899" height="135" rx="16" fill="none" stroke="#1B2330" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="899" height="135" rx="16" fill="none" stroke="url(#afFlow)" stroke-width="1.3" stroke-opacity="0.65" pathLength="100" stroke-dasharray="14 86" stroke-linecap="round">
+    <animate attributeName="stroke-dashoffset" values="100;0" dur="8.5s" repeatCount="indefinite"/>
+  </rect>
+</svg>
