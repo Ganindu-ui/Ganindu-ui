@@ -1,6 +1,10 @@
 <div align="center">
 
-<img src="./assets/hero-banner.svg" alt="Ganindu Pabasara — Computer Science Undergraduate and Software Engineering Intern" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/light.svg" />
+  <img src="./assets/dark.svg" alt="Ganindu Pabasara — profile.sh --live terminal banner" width="100%" />
+</picture>
 
 <br/>
 
